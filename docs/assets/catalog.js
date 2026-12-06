@@ -213,48 +213,6 @@ export const projects = [
     }
   },
   {
-    "id": "Arduino-Web-MP3-Player",
-    "name": "Arduino Web MP3",
-    "category": "하드웨어",
-    "tagline": "아두이노로 웹 MP3 재생하기.",
-    "tech": "C++",
-    "palette": "teal",
-    "glyph": "music",
-    "description": "아두이노로 웹 MP3 재생하기.",
-    "features": [],
-    "website": "",
-    "successor": "",
-    "featured": false,
-    "readme": {
-      "branch": "main",
-      "path": "README.md"
-    }
-  },
-  {
-    "id": "Apple-Music-Web-Player",
-    "name": "Apple Music Web Player",
-    "category": "미디어",
-    "tagline": "웹 기반 음악 플레이어.",
-    "tech": "C#",
-    "palette": "pink",
-    "glyph": "music",
-    "description": "웹 기반 음악 플레이어.",
-    "features": [],
-    "website": "",
-    "successor": "",
-    "featured": false,
-    "iconFile": "./assets/project-icons/apple-music-web.png",
-    "iconSource": {
-      "repository": "tharu8813/Apple-Music-Web-Player",
-      "path": "Resources/icon.png",
-      "sha": "c35fa3f433d18db8eceb0c514ab5935e7a4e9e7a"
-    },
-    "readme": {
-      "branch": "master",
-      "path": "README.md"
-    }
-  },
-  {
     "id": "CloudflaredTunnelHost",
     "name": "Cloudflared Tunnel Host",
     "category": "개발 도구",
@@ -272,66 +230,6 @@ export const projects = [
       "repository": "tharu8813/CloudflaredTunnelHost",
       "path": "icon.png",
       "sha": "70bc4be88959ce032ce0e550498e06e478ef8656"
-    },
-    "readme": {
-      "branch": "master",
-      "path": "README.md"
-    }
-  },
-  {
-    "id": "Min-At-Zero",
-    "name": "Min. At. Zero",
-    "category": "게임 · 시뮬레이션",
-    "tagline": "Minecraft 서버 패치노트 저장소.",
-    "tech": "문서",
-    "palette": "slate",
-    "glyph": "cube",
-    "description": "Minecraft 서버 패치노트 저장소.",
-    "features": [],
-    "website": "",
-    "successor": "",
-    "featured": false,
-    "readme": {
-      "branch": "main",
-      "path": "README.md"
-    }
-  },
-  {
-    "id": "ArduinoLaserGunGameGUN",
-    "name": "Arduino Laser Gun",
-    "category": "하드웨어",
-    "tagline": "아두이노 레이저 총 게임의 총 모듈.",
-    "tech": "C++",
-    "palette": "red",
-    "glyph": "target",
-    "description": "아두이노 레이저 총 게임의 총 모듈.",
-    "features": [],
-    "website": "",
-    "successor": "",
-    "featured": false,
-    "readme": {
-      "branch": "main",
-      "path": "README.md"
-    }
-  },
-  {
-    "id": "LaserGunGameRecords",
-    "name": "Laser Gun Records",
-    "category": "하드웨어",
-    "tagline": "레이저 총 게임의 기록 프로그램.",
-    "tech": "C#",
-    "palette": "blue",
-    "glyph": "chart",
-    "description": "레이저 총 게임의 기록 프로그램.",
-    "features": [],
-    "website": "",
-    "successor": "",
-    "featured": false,
-    "iconFile": "./assets/project-icons/laser-records.ico",
-    "iconSource": {
-      "repository": "tharu8813/LaserGunGameRecords",
-      "path": "Resources/logo_icon.ico",
-      "sha": "b6490c2832fec4a9eab8600071cbcd890397871a"
     },
     "readme": {
       "branch": "master",
@@ -359,24 +257,6 @@ export const projects = [
     },
     "readme": {
       "branch": "master",
-      "path": "README.md"
-    }
-  },
-  {
-    "id": "ArduinoLaserGunGameTarget",
-    "name": "Arduino Laser Target",
-    "category": "하드웨어",
-    "tagline": "아두이노 레이저 총 게임의 과녁 모듈.",
-    "tech": "C++",
-    "palette": "orange",
-    "glyph": "target",
-    "description": "아두이노 레이저 총 게임의 과녁 모듈.",
-    "features": [],
-    "website": "",
-    "successor": "",
-    "featured": false,
-    "readme": {
-      "branch": "main",
       "path": "README.md"
     }
   },
@@ -429,84 +309,6 @@ export const projects = [
     }
   },
   {
-    "id": "Min-At-Zero-Clinet",
-    "name": "Min. At. Zero Client",
-    "category": "게임 · 시뮬레이션",
-    "tagline": "Minecraft 서버 접속용 클라이언트.",
-    "tech": "",
-    "palette": "blue",
-    "glyph": "cube",
-    "description": "Minecraft 서버 접속용 클라이언트.",
-    "features": [],
-    "website": "",
-    "successor": "",
-    "featured": false,
-    "iconFile": "./assets/project-icons/min-zero-client.png",
-    "iconSource": {
-      "repository": "tharu8813/Min-At-Zero-Clinet",
-      "path": "icon.png",
-      "sha": "6b174fa75ae79a511b2e99d6d207b69b615a200c"
-    },
-    "readme": {
-      "branch": "main",
-      "path": "README.md"
-    }
-  },
-  {
-    "id": "TimerPVP",
-    "name": "TimerPVP",
-    "category": "게임 · 시뮬레이션",
-    "tagline": "Minecraft Paper 기반 미니게임 플러그인.",
-    "tech": "Java",
-    "palette": "orange",
-    "glyph": "timer",
-    "description": "Minecraft Paper 기반 미니게임 플러그인.",
-    "features": [],
-    "website": "",
-    "successor": "",
-    "featured": false,
-    "readme": {
-      "branch": "master",
-      "path": "README.md"
-    }
-  },
-  {
-    "id": "Arduino-Recorder",
-    "name": "Arduino Recorder",
-    "category": "하드웨어",
-    "tagline": "아두이노를 이용한 웹 기반 녹음기.",
-    "tech": "C++",
-    "palette": "teal",
-    "glyph": "mic",
-    "description": "아두이노를 이용한 웹 기반 녹음기.",
-    "features": [],
-    "website": "",
-    "successor": "",
-    "featured": false,
-    "readme": {
-      "branch": "main",
-      "path": "README.md"
-    }
-  },
-  {
-    "id": "Arduino-Memory-Game",
-    "name": "Arduino Memory Game",
-    "category": "하드웨어",
-    "tagline": "아두이노 메모리 게임.",
-    "tech": "C++",
-    "palette": "purple",
-    "glyph": "grid",
-    "description": "아두이노 메모리 게임.",
-    "features": [],
-    "website": "",
-    "successor": "",
-    "featured": false,
-    "readme": {
-      "branch": "main",
-      "path": "README.md"
-    }
-  },
-  {
     "id": "SkinChest",
     "name": "SkinChest",
     "category": "게임 · 시뮬레이션",
@@ -555,30 +357,6 @@ export const projects = [
     }
   },
   {
-    "id": "Min-At-Zero-Web-Client",
-    "name": "Min. At. Zero Web",
-    "category": "게임 · 시뮬레이션",
-    "tagline": "Minecraft 서버용 웹 클라이언트.",
-    "tech": "HTML",
-    "palette": "teal",
-    "glyph": "globe",
-    "description": "Minecraft 서버용 웹 클라이언트.",
-    "features": [],
-    "website": "https://tharu8813.github.io/Min-At-Zero-Web-Client/index.html",
-    "successor": "",
-    "featured": false,
-    "iconFile": "./assets/project-icons/min-zero-web.png",
-    "iconSource": {
-      "repository": "tharu8813/Min-At-Zero-Web-Client",
-      "path": "asset/image/96x96.png",
-      "sha": "6c0473ab114f45dc3e5ad96aa0332ead3b390c0d"
-    },
-    "readme": {
-      "branch": "main",
-      "path": "README.md"
-    }
-  },
-  {
     "id": "S-Manager",
     "name": "S-Manager",
     "category": "게임 · 시뮬레이션",
@@ -621,24 +399,6 @@ export const projects = [
       "path": "PenBridge/icon.png",
       "sha": "82494b33003623ce21cd2f6bf1401111a3e84151"
     },
-    "readme": {
-      "branch": "master",
-      "path": "README.md"
-    }
-  },
-  {
-    "id": "Arduino-Recorder-Server",
-    "name": "Arduino Recorder Server",
-    "category": "하드웨어",
-    "tagline": "Arduino Recorder의 서버 프로그램.",
-    "tech": "C#",
-    "palette": "slate",
-    "glyph": "server",
-    "description": "Arduino Recorder의 서버 프로그램.",
-    "features": [],
-    "website": "",
-    "successor": "",
-    "featured": false,
     "readme": {
       "branch": "master",
       "path": "README.md"
