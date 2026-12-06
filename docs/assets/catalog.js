@@ -15,7 +15,37 @@ export const projects = [
     ],
     "website": "https://tharu8813.github.io/ClassTime/",
     "successor": "",
-    "featured": true
+    "featured": true,
+    "iconFile": "./assets/project-icons/classtime-student.png",
+    "iconSource": {
+      "repository": "tharu8813/ClassTime",
+      "path": "electron/icons/student.png",
+      "sha": "ad5f17dd852cd7c9954183fe6f053b9dfe7c60eb"
+    },
+    "appVariants": [
+      {
+        "name": "ClassTime Student",
+        "iconFile": "./assets/project-icons/classtime-student.png",
+        "iconSource": {
+          "repository": "tharu8813/ClassTime",
+          "path": "electron/icons/student.png",
+          "sha": "ad5f17dd852cd7c9954183fe6f053b9dfe7c60eb"
+        }
+      },
+      {
+        "name": "ClassTime Editor",
+        "iconFile": "./assets/project-icons/classtime-teacher.png",
+        "iconSource": {
+          "repository": "tharu8813/ClassTime",
+          "path": "electron/icons/teacher.png",
+          "sha": "9a3eeda5dce9946abd9b92477168932424e1951b"
+        }
+      }
+    ],
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "VEIL-Project",
@@ -32,7 +62,17 @@ export const projects = [
     ],
     "website": "",
     "successor": "",
-    "featured": true
+    "featured": true,
+    "iconFile": "./assets/project-icons/veil.svg",
+    "iconSource": {
+      "repository": "tharu8813/VEIL-Project",
+      "path": "docs/assets/veil-logo.svg",
+      "sha": "72d4805b2a1d49979f97ee2475c91af869044497"
+    },
+    "readme": {
+      "branch": "main",
+      "path": "README.MD"
+    }
   },
   {
     "id": "VECTOR-LAB",
@@ -50,7 +90,11 @@ export const projects = [
     ],
     "website": "",
     "successor": "",
-    "featured": true
+    "featured": true,
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "Music-Motion-Studio",
@@ -67,7 +111,17 @@ export const projects = [
     ],
     "website": "",
     "successor": "",
-    "featured": true
+    "featured": true,
+    "iconFile": "./assets/project-icons/music-motion.png",
+    "iconSource": {
+      "repository": "tharu8813/Music-Motion-Studio",
+      "path": "app/resources/app_icon.png",
+      "sha": "e4129916954656a49c0ff81577b9ca71659e4d4c"
+    },
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "PacksmithRust",
@@ -85,7 +139,11 @@ export const projects = [
     ],
     "website": "",
     "successor": "",
-    "featured": true
+    "featured": true,
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "Neon-Void",
@@ -103,7 +161,11 @@ export const projects = [
     ],
     "website": "",
     "successor": "",
-    "featured": true
+    "featured": true,
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "namu",
@@ -120,7 +182,17 @@ export const projects = [
     ],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/namu.png",
+    "iconSource": {
+      "repository": "tharu8813/namu",
+      "path": "src-tauri/icons/icon.png",
+      "sha": "9dc9f77da9ac06af3d8cbdc73bee8d1575d7997c"
+    },
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "WebPDFConverter",
@@ -134,7 +206,11 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "Arduino-Web-MP3-Player",
@@ -148,7 +224,11 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "Apple-Music-Web-Player",
@@ -162,7 +242,17 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/apple-music-web.png",
+    "iconSource": {
+      "repository": "tharu8813/Apple-Music-Web-Player",
+      "path": "Resources/icon.png",
+      "sha": "c35fa3f433d18db8eceb0c514ab5935e7a4e9e7a"
+    },
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "CloudflaredTunnelHost",
@@ -176,7 +266,17 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/cloudflared.png",
+    "iconSource": {
+      "repository": "tharu8813/CloudflaredTunnelHost",
+      "path": "icon.png",
+      "sha": "70bc4be88959ce032ce0e550498e06e478ef8656"
+    },
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "Min-At-Zero",
@@ -190,7 +290,11 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "ArduinoLaserGunGameGUN",
@@ -204,7 +308,11 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "LaserGunGameRecords",
@@ -218,7 +326,17 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/laser-records.ico",
+    "iconSource": {
+      "repository": "tharu8813/LaserGunGameRecords",
+      "path": "Resources/logo_icon.ico",
+      "sha": "b6490c2832fec4a9eab8600071cbcd890397871a"
+    },
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "Give-me-the-f-cking-video",
@@ -232,7 +350,17 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/video-downloader.png",
+    "iconSource": {
+      "repository": "tharu8813/Give-me-the-f-cking-video",
+      "path": "assets/branding/app-icon.png",
+      "sha": "68985baae59fb371c41a40b78f5daa5da15c5371"
+    },
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "ArduinoLaserGunGameTarget",
@@ -246,7 +374,11 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "YAMEF",
@@ -260,7 +392,17 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/yamef.ico",
+    "iconSource": {
+      "repository": "tharu8813/YAMEF",
+      "path": "icon.ico",
+      "sha": "93f94d52b9784c2e15f561a7a45b7beca0fd2390"
+    },
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "PCTFFM",
@@ -274,7 +416,17 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/pctffm.png",
+    "iconSource": {
+      "repository": "tharu8813/PCTFFM",
+      "path": "icon.png",
+      "sha": "0a56af1341cb98211da602e155a27a913da4618b"
+    },
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "Min-At-Zero-Clinet",
@@ -288,7 +440,17 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/min-zero-client.png",
+    "iconSource": {
+      "repository": "tharu8813/Min-At-Zero-Clinet",
+      "path": "icon.png",
+      "sha": "6b174fa75ae79a511b2e99d6d207b69b615a200c"
+    },
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "TimerPVP",
@@ -302,7 +464,11 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "Arduino-Recorder",
@@ -316,7 +482,11 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "Arduino-Memory-Game",
@@ -330,7 +500,11 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "SkinChest",
@@ -344,7 +518,17 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/skin-chest.ico",
+    "iconSource": {
+      "repository": "tharu8813/SkinChest",
+      "path": "icon.ico",
+      "sha": "61663216a4e670b3cc9d8c6d56e45437bde3cd52"
+    },
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "LyricsPlayer",
@@ -358,7 +542,17 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/lyrics-player.png",
+    "iconSource": {
+      "repository": "tharu8813/LyricsPlayer",
+      "path": "Assets/icon.png",
+      "sha": "386f2bd8124f02aba81931d12c5fe42d7aa39c41"
+    },
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "Min-At-Zero-Web-Client",
@@ -372,7 +566,17 @@ export const projects = [
     "features": [],
     "website": "https://tharu8813.github.io/Min-At-Zero-Web-Client/index.html",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/min-zero-web.png",
+    "iconSource": {
+      "repository": "tharu8813/Min-At-Zero-Web-Client",
+      "path": "asset/image/96x96.png",
+      "sha": "6c0473ab114f45dc3e5ad96aa0332ead3b390c0d"
+    },
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   },
   {
     "id": "S-Manager",
@@ -386,7 +590,17 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/s-manager.ico",
+    "iconSource": {
+      "repository": "tharu8813/S-Manager",
+      "path": "로고.ico",
+      "sha": "b70034705acf38e3f3050b26bac2c439d6b6f17a"
+    },
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "PenBridge",
@@ -400,7 +614,17 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "iconFile": "./assets/project-icons/penbridge.png",
+    "iconSource": {
+      "repository": "tharu8813/PenBridge",
+      "path": "PenBridge/icon.png",
+      "sha": "82494b33003623ce21cd2f6bf1401111a3e84151"
+    },
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "Arduino-Recorder-Server",
@@ -414,7 +638,11 @@ export const projects = [
     "features": [],
     "website": "",
     "successor": "",
-    "featured": false
+    "featured": false,
+    "readme": {
+      "branch": "master",
+      "path": "README.md"
+    }
   },
   {
     "id": "Playlist-Canvas",
@@ -431,7 +659,11 @@ export const projects = [
     ],
     "website": "",
     "successor": "Music-Motion-Studio",
-    "featured": false
+    "featured": false,
+    "readme": {
+      "branch": "main",
+      "path": "README.md"
+    }
   }
 ];
 export const glyphs = {
