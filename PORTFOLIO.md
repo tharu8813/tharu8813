@@ -18,7 +18,7 @@
 - `docs/assets/vendor/`: 로컬 Markdown 렌더러(Marked 4.3.0) 및 HTML 정제 라이브러리(DOMPurify 3.5.1)와 라이선스
 - `docs/.nojekyll`: Jekyll 없이 정적 파일 배포
 
-프로젝트 목록은 2026-12-06에 확인한 공개 비포크 저장소의 스냅샷입니다. 신규 저장소는 catalog.js에 추가하고, 홈에 표시하려면 featured 값을 true로 설정합니다. 홈은 대표 6개를 기준으로 디자인되어 있습니다. 비공개 저장소는 넣지 않습니다. Playlist Canvas는 이전 프로젝트로 분리합니다.
+프로젝트 목록은 2026-12-06에 확인한 공개 비포크 저장소 중 선별한 17개 프로젝트입니다. Min. At. Zero 계열, Arduino 관련 프로젝트(레이저 게임 기록 프로그램 및 녹음기 서버 포함), Apple Music Web Player, Minecraft 관련 프로젝트(SkinChest와 Packsmith Studio 제외)는 포트폴리오에서 제외합니다. 실제 원본 저장소는 삭제하지 않습니다. 제외한 프로젝트를 신규 목록 생성 시 다시 추가하지 않도록 합니다. 신규 저장소는 catalog.js에 추가하고, 홈에 표시하려면 featured 값을 true로 설정합니다. 홈은 대표 6개를 기준으로 디자인되어 있습니다. 비공개 저장소는 넣지 않습니다. Playlist Canvas는 이전 프로젝트로 분리합니다.
 
 프로젝트 원본 아이콘은 `docs/assets/project-icons/`에 로컬 복사하여 사용합니다. `catalog.js`의 `iconSource`에 원본 저장소, 파일 경로와 Git blob SHA를 기록합니다. 원본을 찾지 못했거나 이미지 로드가 실패한 프로젝트는 기존 대체 SVG를 표시합니다. ClassTime은 홈에서 Student 아이콘을 사용하고 상세에서 Student 및 Editor 아이콘을 모두 표시합니다. 프로젝트 그래픽은 포트폴리오용 디자인입니다. 실제 앱 화면은 별도로 명시합니다. README에서 사용한 스크린샷 및 GitHub 아바타는 원본 저장소와 GitHub의 공개 이미지를 참조합니다.
 
