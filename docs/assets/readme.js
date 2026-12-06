@@ -75,7 +75,7 @@ export async function loadReadme(p,rootEl){
   if(!rootEl)return;
   cancelReadme();const controller=new AbortController();active=controller;
   const source=readmeSource(p);rootEl.setAttribute('aria-busy','true');
-  const loading=document.createElement('p');loading.className='readme-loading';loading.setAttribute('role','status');loading.textContent='프로젝트 소개를 불러오는 중입니다.';rootEl.replaceChildren(loading);
+  const loading=document.createElement('p');loading.className='readme-loading';loading.setAttribute('role','status');loading.textContent='README를 불러오는 중입니다.';rootEl.replaceChildren(loading);
   let timer;
   try{
     let markdown;const cached=cache.get(source.raw);
