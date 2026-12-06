@@ -3,6 +3,10 @@
 ## 👋 안녕하세요! 
 저는 IT 전자기기, 특히 컴퓨터 관련해서 관심이 많은 학생입니다!
 
+### 🌌 Portfolio
+
+[프로젝트 포트폴리오 둘러보기](https://tharu8813.github.io/tharu8813/)
+
 ### 🛠️ Tech Stack
 
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
